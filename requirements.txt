@@ -1,0 +1,2 @@
+uix==0.1.0
+# Add other dependencies as needed
